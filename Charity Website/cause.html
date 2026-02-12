@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HopeHands Foundation</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<!-- Inter Font -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Inter', sans-serif;
+    }
+
+    body {
+        background-color: #f8f9fc;
+    }
+
+
+    /* HEADER */
+
+    header {
+        background-color: #ffffff;
+        padding: 30px 70px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    }
+
+    .logo {
+        font-size: 25px;
+        font-weight: 600;
+        color: #111111;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .logo::before {
+        content: "▲";
+        font-size: 14px;
+        color: #060606;
+    }
+
+    nav ul {
+        list-style: none;
+        display: flex;
+        align-items: center;
+        gap: 35px;
+    }
+
+    nav a {
+        text-decoration: none;
+        color: #333;
+        font-size: 20px;
+        font-weight: 500;
+        transition: all 0.3s ease;
+    }
+
+    nav a:hover {
+        color: #1F3D8A;
+    }
+
+    .donate-btn {
+        background-color: #1F3D8A;
+        color: #ffffff;
+        padding: 10px 20px;
+        border-radius: 8px;
+        font-weight: 600;
+        transition: 0.3s ease;
+    }
+
+    .donate-btn:hover {
+        background-color: #162e69;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+        header {
+            padding: 15px 25px;
+        }
+
+        nav ul {
+            gap: 20px;
+        }
+
+        nav a {
+            font-size: 14px;
+        }
+    }
+
+    
+    /* HEADER */
+
+    /* FOOTER */
+
+    .footer {
+    background-color: #d4d5d7;
+    text-align: center;
+    padding: 40px 20px;
+    font-family: 'Inter', sans-serif;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #555;
+    font-size: 16px;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: #1F3D8A;
+}
+
+.social-icons {
+    margin-bottom: 20px;
+}
+
+.social-icons a {
+    color: #555;
+    margin: 0 10px;
+    font-size: 18px;
+    transition: 0.3s ease;
+}
+
+.social-icons a:hover {
+    color: #1F3D8A;
+}
+
+.copyright {
+    font-size: 14px;
+    color: #777;
+}
+
+/* FOOTER */
+
+.section{
+    max-width:1000px;
+    margin:0 auto;
+}
+
+.section h1{
+    font-size:28px;
+    margin-bottom:10px;
+}
+
+.section p.section-desc{
+    color:#666;
+    margin-bottom:40px;
+}
+
+/* CARD STYLE */
+
+.cause-card{
+    background:#fff;
+    border-radius:10px;
+    padding:25px;
+    display:flex;
+    align-items:center;
+    gap:30px;
+    margin-bottom:30px;
+    box-shadow:0 6px 15px rgba(0,0,0,0.06);
+}
+
+.cause-image{
+    width:220px;
+    height:160px;
+    flex-shrink:0;
+}
+
+.cause-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    border-radius:8px;
+}
+
+.cause-content{
+    flex:1;
+}
+
+.cause-content h3{
+    font-size:18px;
+    margin-bottom:10px;
+}
+
+.cause-content p{
+    font-size:14px;
+    color:#555;
+    line-height:1.6;
+}
+
+.cause-button{
+    flex-shrink:0;
+}
+
+.cause-button button{
+    background:#1F3D8A;
+    color:#fff;
+    border:none;
+    padding:10px 18px;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:14px;
+    font-weight:500;
+    transition:0.3s;
+}
+
+.cause-button button:hover{
+    background:#162e69;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    .cause-card{
+        flex-direction:column;
+        align-items:flex-start;
+    }
+
+    .cause-image{
+        width:100%;
+        height:200px;
+    }
+
+    .cause-button{
+        margin-top:15px;
+    }
+
+}
+
+div {
+    cursor: pointer;
+}
+
+</style>
+</head>
+
+<body>
+
+     <!-- HEADER -->
+
+<header>
+    <div class="logo" onclick="location.href='home.html'">HopeHands Foundation</div>
+    <nav>
+        <ul>
+            <li><a href="home.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="cause.html">Causes</a></li>
+            <li><a href="donate.html">Donate</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="donate.html" class="donate-btn">Donate Now</a></li>
+        </ul>
+    </nav>
+</header><br><br>
+
+ <!-- HEADER -->
+
+ 
+<div class="section">
+
+    <h1>Our Causes</h1>
+    <p class="section-desc">
+        Explore the various initiatives and projects we are dedicated to supporting.
+        Your contribution can make a significant difference in the lives of those in need.
+    </p>
+
+    <!-- Cause 1 -->
+    <div class="cause-card">
+        <div class="cause-image">
+            <img src="c1.jpg">
+        </div>
+
+        <div class="cause-content">
+            <h3>Healthcare for Children</h3>
+            <p>
+                Many children lack access to basic healthcare leading to preventable diseases and suffering.
+                We aim to bridge this gap by providing comprehensive medical support including surgeries,
+                treatments, and rehabilitation.
+            </p>
+        </div>
+
+        <div class="cause-button">
+            <button onclick="location.href='donate.html'">Donate for this cause</button>
+        </div>
+    </div>
+
+    <!-- Cause 2 -->
+    <div class="cause-card">
+        <div class="cause-image">
+            <img src="c2.jpg" alt="">
+        </div>
+
+        <div class="cause-content">
+            <h3>Education for All</h3>
+            <p>
+                Education is a fundamental right. We strive to provide quality education and resources
+                to underprivileged children through scholarships, school supplies, and mentorship programs.
+            </p>
+        </div>
+
+        <div class="cause-button">
+           <button onclick="location.href='donate.html'">Donate for this cause</button>
+        </div>
+    </div>
+
+    <!-- Cause 3 -->
+    <div class="cause-card">
+        <div class="cause-image">
+            <img src="c3.jpg" alt="">
+        </div>
+
+        <div class="cause-content">
+            <h3>Poverty Relief</h3>
+            <p>
+                Poverty affects millions. We provide essential resources such as food,
+                clean water, and shelter to families struggling with poverty,
+                ensuring their basic needs are met.
+            </p>
+        </div>
+
+        <div class="cause-button">
+           <button onclick="location.href='donate.html'">Donate for this cause</button>
+        </div>
+    </div>
+
+    <!-- Cause 4 -->
+    <div class="cause-card">
+        <div class="cause-image">
+            <img src="c4.jpg" alt="">
+        </div>
+
+        <div class="cause-content">
+            <h3>Environmental Sustainability</h3>
+            <p>
+                Protecting our planet is crucial. We focus on environmental conservation,
+                tree planting, and sustainability initiatives to create a greener future.
+            </p>
+        </div>
+
+        <div class="cause-button">
+           <button onclick="location.href='donate.html'">Donate for this cause</button>
+        </div>
+    </div>
+
+</div><br><br>
+
+
+ <!-- FOOTER -->
+
+<footer class="footer">
+    <div class="footer-links">
+         <a href="#">About Us</a>
+        <a href="#">Our Programs</a>
+        <a href="#">Volunteer</a>
+        <a href="#">Donate</a>
+        <a href="#">Contact</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+    </div>
+
+    <div class="social-icons">
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+    </div>
+
+    <p class="copyright">
+        © 2024 HopeHands Foundation. All rights reserved.
+    </p>
+</footer>
+
+ <!-- FOOTER -->
+
+</body>
+</html>
